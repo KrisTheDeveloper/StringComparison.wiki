@@ -9,8 +9,8 @@ There will be 3 conditional matches.
 **return** = boolean
 
 **_Examples:_**
-1. input string: "abc"; string pattern: "ABC" ----- return true
-2. input string: "a.c"; string pattern: "ABC" ----- return true
-3. input string: "a*c"; string pattern: "aac" ----- return true
-4. input string: "a*c"; string pattern: "abc" ----- return false
-5. input string: ".*" ; string pattern: "afde" ---- return true (this is a match any condition)
+1. string pattern: "abc"; input string: "ABC" ----- return true
+2. string pattern: "a.c"; input string: "ABC" ----- return true
+3. string pattern: "a*c"; input string: "aac" ----- return true
+4. string pattern: "a*c"; input string: "abc" ----- return false
+5. string pattern: ".*" ; input string: "afde" ---- return true (this is a match any condition)
